@@ -5,6 +5,27 @@
 body {
   padding: 0;
   margin: 0;
+  background-color: antiquewhite;
+}
+
+.game-name {
+  font-family: "Franklin Gothic Medium", "Arial Narrow", Arial, sans-serif;
+  font-size: 36px;
+  font-weight: 500;
+  border-bottom: 1.5px solid black;
+  padding: 10px;
+}
+
+.game-note {
+  font-family: Cambria, Cochin, Georgia, Times, "Times New Roman", serif;
+  border-bottom: 1px solid black;
+  padding: 8px;
+}
+
+.game-creator {
+  font-family:
+    "Trebuchet MS", "Lucida Sans Unicode", "Lucida Grande", "Lucida Sans",
+    Arial, sans-serif;
 }
 
 .screen {
