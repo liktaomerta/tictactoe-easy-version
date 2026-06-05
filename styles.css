@@ -1,0 +1,48 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  padding: 0;
+  margin: 0;
+}
+
+.screen {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.box {
+  padding: 50px;
+  border: 2px solid black;
+}
+
+.boxes {
+  display: grid;
+  grid-template-areas:
+    "first"
+    "second"
+    "third";
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  grid-template-rows: repeat(3, minmax(0, 1fr));
+}
+
+.first-row {
+  grid-area: first;
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+}
+
+.second-row {
+  grid-area: second;
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+}
+
+.third-row {
+  grid-area: third;
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+}
