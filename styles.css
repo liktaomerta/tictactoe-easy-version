@@ -16,7 +16,6 @@ body {
 
 .box {
   padding: 50px;
-  border: 2px solid black;
 }
 
 .boxes {
@@ -25,7 +24,6 @@ body {
     "first"
     "second"
     "third";
-  grid-template-columns: repeat(3, minmax(0, 1fr));
   grid-template-rows: repeat(3, minmax(0, 1fr));
 }
 
@@ -39,10 +37,17 @@ body {
   grid-area: second;
   display: grid;
   grid-template-columns: 1fr 1fr 1fr;
+  border-top: 2px solid black;
+  border-bottom: 2px solid black;
 }
 
 .third-row {
   grid-area: third;
   display: grid;
   grid-template-columns: 1fr 1fr 1fr;
+}
+
+.add-border {
+  border-left: 2px solid black;
+  border-right: 2px solid black;
 }
